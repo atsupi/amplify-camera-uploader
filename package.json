@@ -45,5 +45,10 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "jest": {
+    "moduleNameMapper": {
+      "^@aws-amplify/ui-react/styles\\.css$": "<rootDir>/src/__mocks__/styleMock.js"
+    }
   }
 }
